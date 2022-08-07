@@ -1,5 +1,3 @@
-# Itch.io Integration Plugin
-
 This wiki page contains some how-to's on common actions performed in relation to the itch.io integration plugin
 
 ## Logging in
