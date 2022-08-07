@@ -46,7 +46,7 @@ When an itch.io game is installed, a `More` menu appears with a bunch of options
 - `Played for xx:xx`: Shows how long the user has played the game for
     - This is only shown after playing the game at least once
 
-## Adding installed itch.io games to Steam
+## Adding installed games to Steam
 You can add any installed itch.io game, including (cropped) cover art to steam
 1. Open Alfae
 2. Click on `Plugins` in the top right, click on `Steam Exporter` in the dropdown menu that appears, then click on `Add games to steam`
