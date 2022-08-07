@@ -14,9 +14,9 @@ This wiki page contains some how-to's on common actions performed in relation to
 Free games are not tied to your account, so they won't show up in the application by default.
 1. Open Alfae
 2. Click on `Plugins` in the top right, click on `Itch.io Integration` in the dropdown menu that appears, then press `Search free games/demos`
-    - If only the `Log in` option show, please log in first
+    - If the only option is `Log in`, please log in first
 3. Type a search query in the search bar and click `Search`
-4. Press the `Download` button to temporairly add the game to your library.
+4. Press the `Download` button to temporarily add the game to your library.
     - The orange link opens the corresponding web page of the game in your default browser
 5. Follow [Installing a paid game](#installing-a-paid-game) from step 4 onwards
 
@@ -28,7 +28,7 @@ Free games are not tied to your account, so they won't show up in the applicatio
 4. Click on a game you wish to install, then press `Install`
 5. A menu will pop up asking you what to download. Download the game that's right for your platform
     - If a game provides build information, the version of the game is shown like `[Version x.x.x]`
-    - If both a display name and a file name was found, the display name is displayed normally, and the file name is put between brackets `()`
+    - If both a display name and a file name are found, the display name is displayed normally, and the file name is put between brackets `()`
 6. Wait until the game is downloaded
 7. Launch the game by selecting the game, then pressing `Launch`. Refer to the [More options on games](#more-options-on-games) section for additional information about an installed game's options
 
