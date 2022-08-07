@@ -41,7 +41,7 @@ When an itch.io game is installed, a `More` menu appears with a bunch of options
 - `Config/Info`: Shows a configuration menu. Besides being able to add additional commandline arguments and showing/opening the install location folder, the user can configure the game's boot entry. On install, the game gets scanned for what executables it has. Every executable is put in this boot entry list, so the user can pick the right executable to launch the game. When multiple executables are found, the user is forced to pick an executable
 - `View in browser`: Opens the game's store page in the user's default browser
 - `Uninstall`: Deletes the game from the user's machine
-- `Set Boot Configuration`: Allows the user to pick how the application is launched. This is useful for example, when launching a windows game on linux and you want to select what Proton version (or bottle from bottles) the game is launched in
+- [`Set Boot Configuration`](https://github.com/suchmememanyskill/Alfae/wiki/Boot-profiles): Allows the user to pick how the application is launched. This is useful for example, when launching a windows game on linux and you want to select what Proton version (or bottle from bottles) the game is launched in
     - If the `Estimated platform` is unknown, set a valid boot entry first in the `Config/Info` menu
 - `Played for xx:xx`: Shows how long the user has played the game for
     - This is only shown after playing the game at least once
