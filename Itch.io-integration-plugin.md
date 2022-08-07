@@ -47,7 +47,7 @@ When an itch.io game is installed, a `More` menu appears with a bunch of options
     - This is only shown after playing the game at least once
 
 ## Adding installed games to Steam
-You can add all installed itch.io game, including (cropped) cover art to steam
+You can add all installed itch.io games, including (cropped) cover art to steam
 1. Open Alfae
 2. Click on `Plugins` in the top right, click on `Steam Exporter` in the dropdown menu that appears, then click on `Add games to steam`
 3. Restart steam to see the changes
