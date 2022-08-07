@@ -8,7 +8,7 @@
     - This will add Alfae to the start menu
 4. Launch `Alfae.exe`
 
-## Install (Steam deck):
+## Install (Steam deck)
 1. Launch into the desktop mode
 2. Open a `Konsole` window
 3. Paste the following command into the Konsole window: `curl https://raw.githubusercontent.com/suchmememanyskill/steam-deck-addons/main/Launcher-multiplatform-game-launcher/install-launcher.sh | sh`
