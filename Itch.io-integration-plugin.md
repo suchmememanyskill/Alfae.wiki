@@ -32,7 +32,7 @@ Free games are not tied to your account, so they won't show up in the applicatio
 6. Wait until the game is downloaded
 7. Launch the game by selecting the game, then pressing `Launch`. Refer to the [More options on games](#more-options-on-games) section for additional information about an installed game's options
 
-## Uninstalling an itch.io game
+## Uninstalling a game
 1. Open Alfae
 2. Click on an installed game, then click on `More`, then click on `Uninstall`
 3. Press `Uninstall` on the popup that pops up
