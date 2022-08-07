@@ -1,5 +1,3 @@
-[Back to home page](https://github.com/suchmememanyskill/Alfae/wiki)
-
 # Installation
 ## Windows
 1. Download the [latest Windows.zip](https://github.com/suchmememanyskill/Alfae/releases)
