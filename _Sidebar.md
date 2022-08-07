@@ -1,5 +1,6 @@
 # App
 - [Installation](https://github.com/suchmememanyskill/Alfae/wiki/Installation)
+- [Boot Profiles](https://github.com/suchmememanyskill/Alfae/wiki/Boot-profiles)
 
 # Plugins
 - [Itch.io Integration](https://github.com/suchmememanyskill/Alfae/wiki/Itch.io-integration-plugin)
