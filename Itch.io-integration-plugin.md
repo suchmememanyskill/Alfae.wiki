@@ -16,7 +16,7 @@ Free games are not tied to your account, so they won't show up in the applicatio
 3. Type a search query in the search bar and click `Search`
 4. Press the `Download` button to temporarily add the game to your library.
     - The orange link opens the corresponding web page of the game in your default browser
-5. Follow [Installing a paid game](#installing-a-paid-game) from step 4 onwards
+5. Follow [Installing a paid game](#installing-a-paid-game) from step 5 onwards
 
 ## Installing a paid game
 1. Open Alfae
