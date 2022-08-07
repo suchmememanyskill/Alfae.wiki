@@ -1,4 +1,3 @@
-# Installation
 ## Windows
 1. Download the [latest Windows.zip](https://github.com/suchmememanyskill/Alfae/releases)
 2. Extract this zip to a folder on your machine
