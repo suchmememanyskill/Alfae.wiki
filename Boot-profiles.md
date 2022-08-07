@@ -1,5 +1,3 @@
-# Boot profiles
-
 Boot profiles are wrappers to launch applications with. A simple example would be instead of launching the game directly, you could launch the game in a text editor (as CLI examples: `game.exe` -> `notepad game.exe`). They contain what platform the wrapper runs on, and what type of executable it can launch
 
 Boot profiles are not really used on Windows. The `Native Launcher` launches executables directly. This works identically on Linux.
