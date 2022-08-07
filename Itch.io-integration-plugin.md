@@ -30,7 +30,7 @@ Free games are not tied to your account, so they won't show up in the applicatio
     - If a game provides build information, the version of the game is shown like `[Version x.x.x]`
     - If both a display name and a file name was found, the display name is displayed normally, and the file name is put between brackets `()`
 6. Wait until the game is downloaded
-7. Launch the game by selecting the game, then pressing `Launch`. Refer to the [More options on games](#more-options-on-games) section
+7. Launch the game by selecting the game, then pressing `Launch`. Refer to the [More options on games](#more-options-on-games) section for additional information about an installed game's options
 
 ## Uninstalling an itch.io game
 1. Open Alfae
