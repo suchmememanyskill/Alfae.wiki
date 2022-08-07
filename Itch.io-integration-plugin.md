@@ -6,7 +6,7 @@ This wiki page contains some how-to's on common actions performed in relation to
 1. Open Alfae
 2. Click on `Plugins` in the top right, click on `Itch.io Integration` in the dropdown menu that appears, then click on `Log in`
 3. Press on the `Take me to the api page` link. This will open a browser and take you to the itch.io api keys page
-    - Log in if you haven't already
+    - Log in on the site if you have not already
 4. Press `Generate new API key` on the itch.io page. The page will refresh
 5. Press `View` on this newly generated key, then copy the key. Paste it into Alfae, and press `Login`
 
