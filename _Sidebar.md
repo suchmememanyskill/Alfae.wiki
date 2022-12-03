@@ -5,3 +5,4 @@
 # Plugins
 - [Itch.io Integration](https://github.com/suchmememanyskill/Alfae/wiki/Itch.io-integration-plugin)
 - [Epic Games Integration](https://github.com/suchmememanyskill/Alfae/wiki/Epic-Games-Integration)
+- [SteamGridDb](https://github.com/suchmememanyskill/Alfae/wiki/SteamGridDb-Integration)
